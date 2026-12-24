@@ -1,8 +1,12 @@
-<p><img src="./assets/banner.svg" alt="Basit Ali, full-stack developer, backend first" width="100%"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" alt="Basit Ali, full-stack developer, backend first. Node.js, PostgreSQL, MongoDB and React." width="100%">
+</picture>
 
 I build web applications with Node.js and React, and I care most about the part users never see: the API, the database, and what happens when something fails halfway through.
 
-## Selected work
+## Featured projects
 
 ### [Distributed Job Processor](https://github.com/basitalilabs/distributed-job-processor)
 
@@ -24,9 +28,15 @@ A background job queue built directly on PostgreSQL, with no Redis and no queue 
 | [Mini IMS](https://github.com/basitalilabs/Inventory_db) | Inventory REST API in raw SQL, with JWT auth, validation, rate limiting and a Jest test suite. | Express, PostgreSQL |
 | [TaskHive](https://github.com/basitalilabs/TaskHive) | Task manager with accounts, priorities, due dates and search. [Live demo](https://task-hive-seven.vercel.app) | React, Express, MongoDB |
 
-## Stack
+## Engineering stack
 
-<img src="./assets/stack.svg" alt="Languages: JavaScript, TypeScript, C++, SQL. Backend: Node.js, Express, REST APIs, JWT auth. Databases: PostgreSQL, MongoDB, Mongoose. Frontend: React, Vite, Tailwind CSS. Tooling: Docker, GitHub Actions, Jest, Git." width="100%">
+| Area | Tools |
+| :-- | :-- |
+| **Languages** | JavaScript, TypeScript, C++, SQL |
+| **Backend** | Node.js, Express, REST APIs, JWT auth |
+| **Databases** | PostgreSQL, MongoDB, Mongoose |
+| **Frontend** | React, Vite, Tailwind CSS |
+| **Tooling** | Docker, GitHub Actions, Jest, Git |
 
 ## Merged pull requests on team projects
 
@@ -34,6 +44,6 @@ A background job queue built directly on PostgreSQL, with no Redis and no queue 
 - **[WirasatWizard #1](https://github.com/Lanx-I-Natales/WirasatWizard/pull/1)**: Pakistani inheritance law mode, more heir types and input checks for an inheritance calculator
 - **[WirasatWizard #2](https://github.com/Lanx-I-Natales/WirasatWizard/pull/2)**: FastAPI layer and the full React front end, from calculator to printable report
 
-## Contact
+## Connect
 
-[basitaibhatti57@gmail.com](mailto:basitaibhatti57@gmail.com)
+[basitaibhatti57@gmail.com](mailto:basitaibhatti57@gmail.com) · [github.com/basitalilabs](https://github.com/basitalilabs)
